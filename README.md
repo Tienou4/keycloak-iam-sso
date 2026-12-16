@@ -1,4 +1,4 @@
-# Système IAM avec SSO — Keycloak
+# SSO Keycloak sur AWS
 
 Projet structurant de 2ᵉ année de prépa intégrée (IUC Douala, 25 avril – 17 mai 2026) : **conception et déploiement d'un système de gestion des identités et des accès (IAM)** avec **authentification unique (SSO)**, sur **AWS EC2**.
 
@@ -51,13 +51,10 @@ Hébergement : AWS EC2 (Security Groups restreints)
 
 Synchronisation LDAP/Active Directory · haute disponibilité (cluster Keycloak, réplication PostgreSQL)
 
-## Contenu du dépôt
+## État du dépôt
 
-```
-docs/      rapport et schémas UML / architecture
-docker/    docker-compose.yml (IAM) et docker-compose-elk.yml
-nginx/     configuration du reverse proxy
-scripts/   sauvegarde PostgreSQL
-```
+Ce dépôt présente le projet, son architecture et ses résultats. Les fichiers de configuration ne sont pas publiés, car ils doivent d'abord être nettoyés de leurs secrets.
 
-> 🚧 Fichiers de configuration en cours de mise en ligne (secrets retirés).
+---
+
+[Brayanne Ulrich](https://github.com/Tienou4), élève-ingénieur en cybersécurité à l'INSA Centre Val de Loire (filière STI). Je cherche une alternance de 2 ans dès septembre 2027 : [LinkedIn](https://www.linkedin.com/in/ulrich-tienou).
